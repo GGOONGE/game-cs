@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점: 진상 감별사",
+  "description": "새벽 편의점 카운터에서 손님의 말과 서류 속 모순을 찾아 승인·거절하고 시급을 올리는 단일 파일 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
